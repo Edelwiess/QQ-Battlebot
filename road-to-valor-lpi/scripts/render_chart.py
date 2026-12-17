@@ -155,7 +155,7 @@ def chart(result, score, note, title, font_file):
         if isinstance(strip,Image.Image):
             badge=strip.copy()
             badge.thumbnail((292,26),Image.Resampling.LANCZOS)
-            im.paste(badge,(MARGIN,row_y+17))
+            im.paste(badge,(MARGIN,row_y+13))
             coverage=player.get("coverage",8)
             if coverage<8:
                 details+=f"  ·  {coverage}/8"

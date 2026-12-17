@@ -8,6 +8,7 @@ from analyze import ROOT
 from read_image import (ASSETS,Catalog,battle_cards,EN_CARD_X,EN_CARD_Y,CARD_X,CARD_Y)
 import json
 from hq_ocr import read_hq, review_hq
+from player_labels import nickname_strip
 from battle_frames import grid_score, local_offset
 from read_image import EN_HQ_CENTERS,HQ_CENTERS
 from read_image import gray, warp, english_number_rect, score_ocr
@@ -771,6 +772,8 @@ def read_slots(im,lum,d):
                 issues.append(slot+'王牌')
             cards.append(dict(card_id=cid,level=lev,ace=ace))
         player=dict(hq=phq,cards=cards)
+        strip=nickname_strip(im,s,tx,ty,hx,hy,bool(side))
+        if strip is not None:player["nickname_strip"]=strip
         players.append(player)
     return {'players':players,'level_audit':audit},issues,debug
 

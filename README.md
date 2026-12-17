@@ -13,7 +13,7 @@
     Set-Location app
     ..\.venv\Scripts\python.exe live_preview.py --dry-run ../input/report.png --out ../outputs
 
-本地模式无需 QQ 凭据。数据足够时生成 lpi.png 和 firepower.png。公开版关闭玩家昵称截图提取。请勿提交原图、日志或调试数据。
+本地模式无需 QQ 凭据。数据足够时生成 lpi.png 和 firepower.png。战报出图会截取并显示原图中的玩家昵称，公开分享前请按需打码。请勿提交原图、日志或调试数据。
 
 ## QQ 机器人
 
