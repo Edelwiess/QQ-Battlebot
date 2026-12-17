@@ -1,0 +1,114 @@
+[
+  {
+    "file": "observed-gold-infantry-3mp-001.png",
+    "id": "observed-gold-infantry-3mp",
+    "label": "金框步兵（3 费）",
+    "kind": "unknown",
+    "cost": 3
+  },
+  {
+    "file": "observed-gray-emplacement-3mp-002.png",
+    "id": "observed-gray-emplacement-3mp",
+    "label": "灰框阵地（3 费）",
+    "kind": "unknown",
+    "cost": 3
+  },
+  {
+    "file": "us-willys-mb-detail.png",
+    "id": "us-willys-mb",
+    "label": "Willys MB越野车",
+    "cost": 2,
+    "kind": "combat"
+  },
+  {
+    "file": "us-willys-mb-report.png",
+    "id": "us-willys-mb",
+    "label": "Willys MB越野车",
+    "cost": 2,
+    "kind": "combat"
+  },
+  {
+    "file": "us-bar-support-detail.png",
+    "id": "us-bar-support",
+    "label": "BAR支援火力班",
+    "cost": 3,
+    "kind": "combat"
+  },
+  {
+    "file": "us-bar-support-report.png",
+    "id": "us-bar-support",
+    "label": "BAR支援火力班",
+    "cost": 3,
+    "kind": "combat"
+  },
+  {
+    "file": "su-at-gun-emplacement-detail.png",
+    "id": "su-at-gun-emplacement",
+    "label": "反坦克炮阵地",
+    "cost": 5,
+    "kind": "combat"
+  },
+  {
+    "file": "su-at-gun-emplacement-ace-report.png",
+    "id": "su-at-gun-emplacement",
+    "label": "反坦克炮阵地",
+    "cost": 5,
+    "kind": "combat"
+  },
+  {
+    "file": "us-decoy-tank-detail.png",
+    "id": "us-decoy-tank",
+    "label": "伪装坦克模型",
+    "cost": 2,
+    "kind": "combat"
+  },
+  {
+    "file": "us-decoy-tank-report.png",
+    "id": "us-decoy-tank",
+    "label": "伪装坦克模型",
+    "cost": 2,
+    "kind": "combat"
+  },
+  {
+    "file": "general-order-deck.png",
+    "id": "de-04-07",
+    "label": "将军令",
+    "kind": "copy",
+    "cost": null
+  },
+  {
+    "file": "general-order-report.png",
+    "id": "de-04-07",
+    "label": "将军令",
+    "kind": "copy",
+    "cost": null
+  },
+  {
+    "file": "observed-soviet-squad-6mp-013.png",
+    "id": "observed-soviet-squad-6mp",
+    "label": "苏军战报卡（6费）",
+    "kind": "unknown",
+    "cost": 6
+  },
+  {
+    "file": "observed-red-beret-4mp-014.png",
+    "id": "observed-red-beret-4mp",
+    "label": "紫框红帽卡（4费）",
+    "kind": "unknown",
+    "cost": 4
+  },
+  {
+    "file": "jp-infantry-015.png",
+    "id": "jp-infantry",
+    "label": "日军步兵",
+    "kind": "unknown",
+    "cost": 4
+  },
+  {
+    "file": "observed-us-infantry-1mp-016.png",
+    "id": "observed-us-infantry-1mp",
+    "label": "美军步兵（1费）",
+    "kind": "combat",
+    "cost": 1
+  }
+]

@@ -1,0 +1,30 @@
+services:
+  qq-battlebot:
+    image: qq-battlebot:qu605-1
+    platform: linux/amd64
+    build: .
+    environment:
+      QQ_APP_ID: ${QQ_APP_ID:?Set QQ_APP_ID in .env}
+    restart: unless-stopped
+    init: true
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 1g
+    cpus: 1.5
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,nodev,mode=1777,size=64m
+    volumes:
+      - qq-battlebot-state:/state
+    secrets: [qq_app_secret]
+    logging:
+      driver: json-file
+      options:
+        max-size: "5m"
+        max-file: "2"
+secrets:
+  qq_app_secret:
+    file: ./secrets/app_secret
+volumes:
+  qq-battlebot-state:
+

@@ -1,0 +1,962 @@
+{
+  "GD_Jagdtiger": {
+    "file": "cards/GD_Jagdtiger.png",
+    "image": "GD_Card_Jagdtiger",
+    "name_zh": "奥托·克拉尼乌斯",
+    "name_en": "Otto Cranius"
+  },
+  "GE_AntiTankGun": {
+    "file": "cards/GE_AntiTankGun.png",
+    "image": "GE_Card_AntiTankGun",
+    "name_zh": "5cm反坦克炮操作班",
+    "name_en": "5cm Anti-Tank Gun"
+  },
+  "GE_Brummbar": {
+    "file": "cards/GE_Brummbar.png",
+    "image": "GE_Card_Brummbar",
+    "name_zh": "Sturmpanzer IV号突击坦克",
+    "name_en": "Sturmpanzer IV Brummbar"
+  },
+  "GE_CP": {
+    "file": "cards/GE_CP.png",
+    "image": "GE_Card_CP",
+    "name_zh": "野战指挥所",
+    "name_en": "Field Command Post"
+  },
+  "GE_Fallschirmjager": {
+    "file": "cards/GE_Fallschirmjager.png",
+    "image": "GE_Card_Fallschirmjager",
+    "name_zh": "空降猎兵",
+    "name_en": "Fallschirmjager"
+  },
+  "GE_Flak88Camp": {
+    "file": "cards/GE_Flak88Camp.png",
+    "image": "GE_Card_Pak38Camp",
+    "name_zh": "FlaK 88高射炮阵地",
+    "name_en": "FlaK 88 AA-Gun Camp"
+  },
+  "GE_FlameThrower": {
+    "file": "cards/GE_FlameThrower.png",
+    "image": "GE_Card_FlameThrower",
+    "name_zh": "火焰喷射兵",
+    "name_en": "Flamethrower"
+  },
+  "GE_Glider": {
+    "file": "cards/GE_Glider.png",
+    "image": "GE_Card_Glider",
+    "name_zh": "奥托·斯科尔兹内",
+    "name_en": "Auto Skorjeny"
+  },
+  "GE_Goliath": {
+    "file": "cards/GE_Goliath.png",
+    "image": "GE_Card_Goliath",
+    "name_zh": "遥控炸弹",
+    "name_en": "Goliath"
+  },
+  "GE_GoliathFabrik": {
+    "file": "cards/GE_GoliathFabrik.png",
+    "image": "GE_Card_GoliathFabrik",
+    "name_zh": "遥控炸弹工厂",
+    "name_en": "Goliath Factory"
+  },
+  "GE_Granatwerfer": {
+    "file": "cards/GE_Granatwerfer.png",
+    "image": "GE_Card_Granatwerfer",
+    "name_zh": "5cm轻迫击炮操作兵",
+    "name_en": "5cm Light Mortar"
+  },
+  "GE_GunterHalm": {
+    "file": "cards/GE_GunterHalm.png",
+    "image": "GE_Card_GunterHalm",
+    "name_zh": "古斯塔夫哈克",
+    "name_en": "Gustav Hartke"
+  },
+  "GE_Hetzer": {
+    "file": "cards/GE_Hetzer.png",
+    "image": "GE_Card_Hetzer",
+    "name_zh": "Jagdpanzer38式坦克歼击车",
+    "name_en": "Jagdpanzer 38(t) Hetzer"
+  },
+  "GE_MG42Camp": {
+    "file": "cards/GE_MG42Camp.png",
+    "image": "GE_Card_MG42Camp",
+    "name_zh": "MG42重机枪阵地",
+    "name_en": "MG42 HMG Camp"
+  },
+  "GE_MachineGunGroup": {
+    "file": "cards/GE_MachineGunGroup.png",
+    "image": "GE_Card_MachineGunGroup",
+    "name_zh": "MG42重机枪操作班",
+    "name_en": "MG42 HMG Team"
+  },
+  "GE_Marcks": {
+    "file": "cards/GE_Marcks.png",
+    "image": "GE_Card_Marcks",
+    "name_zh": "埃里希·马尔克斯",
+    "name_en": "Erich Mark"
+  },
+  "GE_Mirror": {
+    "file": "cards/GE_Mirror.png",
+    "image": "GE_Card_Mirror",
+    "name_zh": "将军令",
+    "name_en": "General’s Directive"
+  },
+  "GE_MortarCamp": {
+    "file": "cards/GE_MortarCamp.png",
+    "image": "GE_Card_MortarCamp",
+    "name_zh": "8cm迫击炮阵地",
+    "name_en": "8cm Mortar Camp"
+  },
+  "GE_Oberstabsarzt": {
+    "file": "cards/GE_Oberstabsarzt.png",
+    "image": "GE_Card_Oberstabsarzt",
+    "name_zh": "医务官",
+    "name_en": "Doctor"
+  },
+  "GE_Ostwind": {
+    "file": "cards/GE_Ostwind.png",
+    "image": "GE_Card_Ostwind",
+    "name_zh": "Flakpanzer IV东风式自走防空炮",
+    "name_en": "Flakpanzer IV Ostwind"
+  },
+  "GE_Panther": {
+    "file": "cards/GE_Panther.png",
+    "image": "GE_Card_Panther",
+    "name_zh": "Pz.Kpfw. V豹式坦克",
+    "name_en": "Pz.Kpfw. V Panther"
+  },
+  "GE_Panzer4": {
+    "file": "cards/GE_Panzer4.png",
+    "image": "GE_Card_Panzer4",
+    "name_zh": "Pz.Kpfw. IV四号坦克",
+    "name_en": "Pz.Kpfw. IV Medium Tank"
+  },
+  "GE_Panzer4D": {
+    "file": "cards/GE_Panzer4D.png",
+    "image": "GE_Card_Panzer4D",
+    "name_zh": "Pz.Kpfw. IV D型",
+    "name_en": "Pz.Kpfw. IV Ausf. D"
+  },
+  "GE_Panzergrenadier": {
+    "file": "cards/GE_Panzergrenadier.png",
+    "image": "GE_Card_Grenadier",
+    "name_zh": "装甲掷弹兵",
+    "name_en": "Panzergrenadier"
+  },
+  "GE_Panzerwerfer": {
+    "file": "cards/GE_Panzerwerfer.png",
+    "image": "GE_Card_Panzerwerfer",
+    "name_zh": "Sd.kfz. 4/1自走火箭炮",
+    "name_en": "Sd.kfz. 4/1 Panzerwerfer"
+  },
+  "GE_Pionier": {
+    "file": "cards/GE_Pionier.png",
+    "image": "GE_Card_Pionier",
+    "name_zh": "野战工程兵",
+    "name_en": "Pioneers"
+  },
+  "GE_R75": {
+    "file": "cards/GE_R75.png",
+    "image": "GE_Card_R75",
+    "name_zh": "R-75摩托车",
+    "name_en": "R-75 Motorcycle"
+  },
+  "GE_ReconSquad": {
+    "file": "cards/GE_ReconSquad.png",
+    "image": "GE_Card_ReconSquad",
+    "name_zh": "搜索队",
+    "name_en": "Recon Squad"
+  },
+  "GE_Rommel": {
+    "file": "cards/GE_Rommel.png",
+    "image": "GE_Card_Rommel",
+    "name_zh": "埃尔温·隆美尔",
+    "name_en": "Edwin Roomel"
+  },
+  "GE_Scout": {
+    "file": "cards/GE_Scout.png",
+    "image": "GE_Card_Scout",
+    "name_zh": "侦察兵",
+    "name_en": "Pointman"
+  },
+  "GE_Sdkfz234": {
+    "file": "cards/GE_Sdkfz234.png",
+    "image": "GE_Card_Sdkfz234",
+    "name_zh": "Sd.Kfz. 234/1装甲车",
+    "name_en": "Sd.Kfz. 234/1 Armored Car"
+  },
+  "GE_Sdkfz250": {
+    "file": "cards/GE_Sdkfz250.png",
+    "image": "GE_Card_Sdkfz250",
+    "name_zh": "Sd.Kfz. 250/7迫击炮搭载装甲车",
+    "name_en": "Sd.Kfz. 250/7 Mortar Half-track"
+  },
+  "GE_Sniper": {
+    "file": "cards/GE_Sniper.png",
+    "image": "GE_Card_Sniper",
+    "name_zh": "狙击手",
+    "name_en": "Sniper"
+  },
+  "GE_Stormtrooper": {
+    "file": "cards/GE_Stormtrooper.png",
+    "image": "GE_Card_Stormtrooper",
+    "name_zh": "突击队",
+    "name_en": "Stormtroopers"
+  },
+  "GE_StuG3": {
+    "file": "cards/GE_StuG3.png",
+    "image": "GE_Card_StuG3",
+    "name_zh": "StuG III三号突击炮G型",
+    "name_en": "StuG III Ausf. G"
+  },
+  "GE_StuG4": {
+    "file": "cards/GE_StuG4.png",
+    "image": "GE_Card_StuG4",
+    "name_zh": "StuG IV四号突击炮",
+    "name_en": "StuG IV"
+  },
+  "GE_TankFabrik": {
+    "file": "cards/GE_TankFabrik.png",
+    "image": "GE_Card_TankFabrik",
+    "name_zh": "坦克工厂",
+    "name_en": "Tank Factory"
+  },
+  "GE_Tiger1": {
+    "file": "cards/GE_Tiger1.png",
+    "image": "GE_Card_Tiger1",
+    "name_zh": "Pz.Kpfw. VI虎式坦克",
+    "name_en": "Pz.Kpfw. VI Tiger"
+  },
+  "GE_Volksgrenadier": {
+    "file": "cards/GE_Volksgrenadier.png",
+    "image": "GE_Card_Volksgrenadier",
+    "name_zh": "国民掷弹兵",
+    "name_en": "Volksgrenadier"
+  },
+  "GO_38tA": {
+    "file": "cards/GO_38tA.png",
+    "image": "GO_Card_38tA",
+    "name_zh": "Pz.Kpfw. 38(t)轻坦克",
+    "name_en": "Pz.Kpfw. 38(t) Light Tank"
+  },
+  "GO_ATCamp": {
+    "file": "cards/GO_ATCamp.png",
+    "image": "GO_Card_ATCamp",
+    "name_zh": "伪装反坦克炮阵地",
+    "name_en": "Camouflage Anti-Tank Gun Camp"
+  },
+  "GO_ArmeePionier": {
+    "file": "cards/GO_ArmeePionier.png",
+    "image": "GO_Card_ArmeePionier",
+    "name_zh": "设备工兵",
+    "name_en": "Military Engineer"
+  },
+  "GO_AssaultGrenadier": {
+    "file": "cards/GO_AssaultGrenadier.png",
+    "image": "GO_Card_AssaultGrenadier",
+    "name_zh": "强袭投掷兵",
+    "name_en": "Assault Grenadiers"
+  },
+  "GO_BergePanther": {
+    "file": "cards/GO_BergePanther.png",
+    "image": "GO_Card_BergePanther",
+    "name_zh": "Sd.Kfz. 179豹式坦克",
+    "name_en": "Sd.Kfz.179 Bergepanther"
+  },
+  "GO_CannonCamp": {
+    "file": "cards/GO_CannonCamp.png",
+    "image": "GO_Card_CannonCamp",
+    "name_zh": "步兵支援炮阵地",
+    "name_en": "Fire Support Camp"
+  },
+  "GO_Fahrzeugfabrik": {
+    "file": "cards/GO_Fahrzeugfabrik.png",
+    "image": "GO_Card_Fahrzeugfabrik",
+    "name_zh": "车辆工厂",
+    "name_en": "Vehicle Factory"
+  },
+  "GO_FallschirmTrooper": {
+    "file": "cards/GO_FallschirmTrooper.png",
+    "image": "GO_Card_FallschirmTrooper",
+    "name_zh": "降落伞骑兵",
+    "name_en": "Fallschirm Troopers"
+  },
+  "GO_Ferdinand": {
+    "file": "cards/GO_Ferdinand.png",
+    "image": "GO_Card_Ferdinand",
+    "name_zh": "Panzerjager虎式坦克(P). 象式重坦克歼击车",
+    "name_en": "Panzerjager Tiger (P). Ferdinand "
+  },
+  "GO_FlameCamp": {
+    "file": "cards/GO_FlameCamp.png",
+    "image": "GO_Card_FlameCamp",
+    "name_zh": "火焰放射阵地",
+    "name_en": "Flamethrower Camp"
+  },
+  "GO_Grenadier": {
+    "file": "cards/GO_Grenadier.png",
+    "image": "GO_Card_Grenadier",
+    "name_zh": "投掷兵",
+    "name_en": "Grenadiers"
+  },
+  "GO_Guderian": {
+    "file": "cards/GO_Guderian.png",
+    "image": "GO_Card_Guderian",
+    "name_zh": "卡洛斯·洛伦茨",
+    "name_en": "Kalos Lorentz"
+  },
+  "GO_GunGroup": {
+    "file": "cards/GO_GunGroup.png",
+    "image": "GO_Card_GunGroup",
+    "name_zh": "特等射击部队",
+    "name_en": "Elite Marksman Squad"
+  },
+  "GO_Hospital": {
+    "file": "cards/GO_Hospital.png",
+    "image": "GO_Card_Hospital",
+    "name_zh": "野战医院",
+    "name_en": "Field Hospital"
+  },
+  "GO_Hoth": {
+    "file": "cards/GO_Hoth.png",
+    "image": "GO_Card_Hoth",
+    "name_zh": "亨德里克霍夫曼",
+    "name_en": "Hendrik Hoffmann"
+  },
+  "GO_Kettenkrad": {
+    "file": "cards/GO_Kettenkrad.png",
+    "image": "GO_Card_Kettenkrad",
+    "name_zh": "Sd.Kfz. 2半履带摩托车",
+    "name_en": "Sd.Kfz. 2 Kettenkrad HK101"
+  },
+  "GO_Knispel": {
+    "file": "cards/GO_Knispel.png",
+    "image": "GO_Card_Knispel",
+    "name_zh": "库尔特·克里斯",
+    "name_en": "Kurt Knis"
+  },
+  "GO_LuftwaffePionier": {
+    "file": "cards/GO_LuftwaffePionier.png",
+    "image": "GO_Card_LuftwaffePionier",
+    "name_zh": "纳粹德国空军队",
+    "name_en": "Luftwaffe Engineers"
+  },
+  "GO_Marder3H": {
+    "file": "cards/GO_Marder3H.png",
+    "image": "GO_Card_Marder3H",
+    "name_zh": "Sd.Kfz. 139/8黄鼠狼III坦克歼击车H型",
+    "name_en": "Sd.Kfz. 139/8 Marder III Ausf. H"
+  },
+  "GO_Maultier": {
+    "file": "cards/GO_Maultier.png",
+    "image": "GO_Card_Maultier",
+    "name_zh": "8,8cm Flak 36 半履带卡车",
+    "name_en": "8,8cm Flak 36 Maultier"
+  },
+  "GO_Medic": {
+    "file": "cards/GO_Medic.png",
+    "image": "GO_Card_Medic",
+    "name_zh": "野战医务班",
+    "name_en": "Field Medics"
+  },
+  "GO_Nashorn": {
+    "file": "cards/GO_Nashorn.png",
+    "image": "GO_Card_Nashorn",
+    "name_zh": "Sd.Kfz. 164 犀牛式驱逐战车",
+    "name_en": "Sd.Kfz. 164 Nashorn"
+  },
+  "GO_Nebelwerfer": {
+    "file": "cards/GO_Nebelwerfer.png",
+    "image": "GO_Card_Nebelwerfer",
+    "name_zh": "多管火箭炮发射器操作班",
+    "name_en": "Multiple Rocket Launcher Team"
+  },
+  "GO_Officer": {
+    "file": "cards/GO_Officer.png",
+    "image": "GO_Card_Officer",
+    "name_zh": "菲力克斯•史奈德",
+    "name_en": "Felix Schneider"
+  },
+  "GO_PantherD": {
+    "file": "cards/GO_PantherD.png",
+    "image": "GO_Card_PantherD",
+    "name_zh": "Pz.Kpfw. V豹式坦克D型",
+    "name_en": "Pz.Kpfw. V Panther Ausf. D"
+  },
+  "GO_Panzer3F": {
+    "file": "cards/GO_Panzer3F.png",
+    "image": "GO_Card_Panzer3F",
+    "name_zh": "Pz.Kpfw. 3号坦克F型",
+    "name_en": "Pz.Kpfw. III Medium Tank Ausf. F"
+  },
+  "GO_PanzerStorm": {
+    "file": "cards/GO_PanzerStorm.png",
+    "image": "GO_Card_PanzerStorm",
+    "name_zh": "装甲突袭队",
+    "name_en": "Armored Stormtroopers"
+  },
+  "GO_ScoutSquad": {
+    "file": "cards/GO_ScoutSquad.png",
+    "image": "GO_Card_ScoutSquad",
+    "name_zh": "侦察兵",
+    "name_en": "Scout"
+  },
+  "GO_Sdkfz222": {
+    "file": "cards/GO_Sdkfz222.png",
+    "image": "GO_Card_Sdkfz222",
+    "name_zh": "Sd.Kfz. 222侦察装甲车",
+    "name_en": "Sd.Kfz. 222 Scout Car"
+  },
+  "GO_Sdkfz2342": {
+    "file": "cards/GO_Sdkfz2342.png",
+    "image": "GO_Card_Sdkfz2342",
+    "name_zh": "Sd.Kfz. 234/2 puma",
+    "name_en": "Sd.Kfz. 234/2 Puma"
+  },
+  "GO_Sdkfz251": {
+    "file": "cards/GO_Sdkfz251.png",
+    "image": "GO_Card_Sdkfz251",
+    "name_zh": "Sd.Kfz. 251/16火焰喷射装甲车",
+    "name_en": "Sd.Kfz. 251/16 Flammpanzerwagen"
+  },
+  "GO_Sdkfz252": {
+    "file": "cards/GO_Sdkfz252.png",
+    "image": "GO_Card_Sdkfz252",
+    "name_zh": "Sd.Kfz. 252弹药支援车辆",
+    "name_en": "Sd.Kfz. 252 Ammo Carrier"
+  },
+  "GO_StuH42": {
+    "file": "cards/GO_StuH42.png",
+    "image": "GO_Card_StuH42",
+    "name_zh": "StuH 42 G突击榴弹炮",
+    "name_en": "Sd.Kfz 142/2 StuH 42"
+  },
+  "GO_Trench": {
+    "file": "cards/GO_Trench.png",
+    "image": "GO_Card_Trench",
+    "name_zh": "简易阵地",
+    "name_en": "Temporary Camp"
+  },
+  "GO_Wirbelwind": {
+    "file": "cards/GO_Wirbelwind.png",
+    "image": "GO_Card_Wirbelwind",
+    "name_zh": "Flakpanzer IV旋风式防空战车",
+    "name_en": "Flakpanzer IV Wirbelwind"
+  },
+  "GO_Wurfrahmen40": {
+    "file": "cards/GO_Wurfrahmen40.png",
+    "image": "GO_Card_Wurfrahmen40",
+    "name_zh": "40多管火箭炮",
+    "name_en": "Wurfrahmen 40"
+  },
+  "IT_CarroArmatoP2640": {
+    "file": "cards/IT_CarroArmatoP2640.png",
+    "image": "IT_Card_P2640",
+    "name_zh": "P26/40",
+    "name_en": "P26/40"
+  },
+  "IT_Guastatori": {
+    "file": "cards/IT_Guastatori.png",
+    "image": "IT_Card_Guastatori",
+    "name_zh": "爆破工程兵",
+    "name_en": "Demolition Engineer"
+  },
+  "JP_BayonetAssault": {
+    "file": "cards/JP_BayonetAssault.png",
+    "image": "JP_Card_Banzai",
+    "name_zh": "刺刀突击兵",
+    "name_en": "Bayonet Assault Troopers"
+  },
+  "JP_Miyajaki": {
+    "file": "cards/JP_Miyajaki.png",
+    "image": "JP_Card_Miyajaki",
+    "name_zh": "宫崎",
+    "name_en": "Miyazaki"
+  },
+  "JP_YamatoNavalGun": {
+    "file": "cards/JP_YamatoNavalGun.png",
+    "image": "JP_Card_YamatoNavalGun",
+    "name_zh": "大和砲",
+    "name_en": "Yamato Cannon"
+  },
+  "SU_ATCamp": {
+    "file": "cards/SU_ATCamp.png",
+    "image": "SU_Card_ATCamp",
+    "name_zh": "反坦克炮阵地",
+    "name_en": "Anti-Tank Gun Camp"
+  },
+  "SU_Alexander": {
+    "file": "cards/SU_Alexander.png",
+    "image": "SU_Card_Alexander",
+    "name_zh": "阿列克谢·卢金",
+    "name_en": "Alexei Lukin"
+  },
+  "SU_AntiTankRifle": {
+    "file": "cards/SU_AntiTankRifle.png",
+    "image": "SU_Card_AntiTankRifle",
+    "name_zh": "反坦克步枪班",
+    "name_en": "Anti-Tank Rifle Team"
+  },
+  "SU_BA64": {
+    "file": "cards/SU_BA64.png",
+    "image": "SU_Card_BA64",
+    "name_zh": "BA-64装甲车",
+    "name_en": "BA-64 Armored Vehicle"
+  },
+  "SU_BM13": {
+    "file": "cards/SU_BM13.png",
+    "image": "SU_Card_BM13",
+    "name_zh": "BM-13火箭炮",
+    "name_en": "BM13 Katyusha"
+  },
+  "SU_BM13_Group": {
+    "file": "cards/SU_BM13_Group.png",
+    "image": "SU_Card_BM13_Group",
+    "name_zh": "BM-13火箭炮支援队",
+    "name_en": "BM13 Katyusha Support Unit"
+  },
+  "SU_Conscript": {
+    "file": "cards/SU_Conscript.png",
+    "image": "SU_Card_Conscript",
+    "name_zh": "征集兵",
+    "name_en": "Conscripts"
+  },
+  "SU_ConscriptCamp": {
+    "file": "cards/SU_ConscriptCamp.png",
+    "image": "SU_Card_ConscriptCamp",
+    "name_zh": "红军军营",
+    "name_en": "Red Army Conscription Office"
+  },
+  "SU_FlagBearer": {
+    "file": "cards/SU_FlagBearer.png",
+    "image": "SU_Card_FlagBearer",
+    "name_zh": "革命的旗手",
+    "name_en": "Flag Bearer of the Revolution"
+  },
+  "SU_GAZAA": {
+    "file": "cards/SU_GAZAA.png",
+    "image": "SU_Card_GAZAA",
+    "name_zh": "GAZ-AA步兵支援卡车",
+    "name_en": "GAZ-AA Infantry Support Truck"
+  },
+  "SU_GuardianForce": {
+    "file": "cards/SU_GuardianForce.png",
+    "image": "SU_Card_GuardianForce",
+    "name_zh": "近卫特种部队",
+    "name_en": "Guardian Special Force"
+  },
+  "SU_GuardianTroops": {
+    "file": "cards/SU_GuardianTroops.png",
+    "image": "SU_Card_GuardianTroops",
+    "name_zh": "近卫兵部队",
+    "name_en": "Guardian Squad"
+  },
+  "SU_GunCamp": {
+    "file": "cards/SU_GunCamp.png",
+    "image": "SU_Card_GunCamp",
+    "name_zh": "马克沁重机枪阵地",
+    "name_en": "Maxim HMG Camp"
+  },
+  "SU_KV240": {
+    "file": "cards/SU_KV240.png",
+    "image": "SU_Card_KV240",
+    "name_zh": "KV-2重坦克",
+    "name_en": "KV-2 Heavy Tank"
+  },
+  "SU_Lyudmila": {
+    "file": "cards/SU_Lyudmila.png",
+    "image": "SU_Card_Lyudmila",
+    "name_zh": "莉迪亚雷巴尔克",
+    "name_en": "Lydia Ribalco"
+  },
+  "SU_MPBoosterCamp": {
+    "file": "cards/SU_MPBoosterCamp.png",
+    "image": "SU_Card_MPBoosterCamp",
+    "name_zh": "小型精炼所",
+    "name_en": "Small Refinery"
+  },
+  "SU_MaximGroup": {
+    "file": "cards/SU_MaximGroup.png",
+    "image": "SU_Card_MaximGroup",
+    "name_zh": "马克沁重机枪班",
+    "name_en": "Maxim HMG Team"
+  },
+  "SU_MortarCamp": {
+    "file": "cards/SU_MortarCamp.png",
+    "image": "SU_Card_MortarCamp",
+    "name_zh": "M1938重型迫击炮阵地",
+    "name_en": "M1938 Heavy Mortar Camp"
+  },
+  "SU_MortarTeam": {
+    "file": "cards/SU_MortarTeam.png",
+    "image": "SU_Card_MortalTeam",
+    "name_zh": "PM-41 82mm重型迫击炮操作班",
+    "name_en": "PM-41 82mm Heavy Mortar Team"
+  },
+  "SU_Nikita": {
+    "file": "cards/SU_Nikita.png",
+    "image": "SU_Card_Nikita",
+    "name_zh": "尼古拉斯•马卡罗夫",
+    "name_en": "Nikolas Makarov"
+  },
+  "SU_PartisanA": {
+    "file": "cards/SU_PartisanA.png",
+    "image": "SU_Card_PartisanA",
+    "name_zh": "游击队",
+    "name_en": "Partisans"
+  },
+  "SU_PenalBattalion": {
+    "file": "cards/SU_PenalBattalion.png",
+    "image": "SU_Card_PenalBattalion",
+    "name_zh": "刑罚部队",
+    "name_en": "Penal Troop"
+  },
+  "SU_ReCycleCamp": {
+    "file": "cards/SU_ReCycleCamp.png",
+    "image": "SU_Card_ReCycleCamp",
+    "name_zh": "回收处理厂",
+    "name_en": "Recycling Center"
+  },
+  "SU_RifleGrenade": {
+    "file": "cards/SU_RifleGrenade.png",
+    "image": "SU_Card_RifleGrenade",
+    "name_zh": "枪榴弹小队",
+    "name_en": "Rifle Grenadier Platoon"
+  },
+  "SU_SU152": {
+    "file": "cards/SU_SU152.png",
+    "image": "SU_Card_SU152",
+    "name_zh": "SU-152",
+    "name_en": "SU-152"
+  },
+  "SU_SU85": {
+    "file": "cards/SU_SU85.png",
+    "image": "SU_Card_SU85",
+    "name_zh": "SU-85坦克歼击车",
+    "name_en": "SU-85 Tank Destroyer"
+  },
+  "SU_ShockGuardian": {
+    "file": "cards/SU_ShockGuardian.png",
+    "image": "SU_Card_ShockGuardian",
+    "name_zh": "冲击近卫兵小队",
+    "name_en": "Shock Guardian Platoon"
+  },
+  "SU_Sniper": {
+    "file": "cards/SU_Sniper.png",
+    "image": "SU_Card_Sniper",
+    "name_zh": "侦察狙击手",
+    "name_en": "Scout Snipers"
+  },
+  "SU_StumPioneers": {
+    "file": "cards/SU_StumPioneers.png",
+    "image": "SU_Card_StumPioneers",
+    "name_zh": "突袭工程兵",
+    "name_en": "Sturmpioneer"
+  },
+  "SU_T20": {
+    "file": "cards/SU_T20.png",
+    "image": "SU_Card_T20",
+    "name_zh": "T-20履带牵引装甲车",
+    "name_en": "T-20 Komsomolets"
+  },
+  "SU_T2838": {
+    "file": "cards/SU_T2838.png",
+    "image": "SU_Card_T2838",
+    "name_zh": "T-28中型坦克",
+    "name_en": "T-28 Medium Tank"
+  },
+  "SU_T2838_Group": {
+    "file": "cards/SU_T2838_Group.png",
+    "image": "SU_Card_T2838_Group",
+    "name_zh": "T-28突击部队",
+    "name_en": "T-28 Assault Troops"
+  },
+  "SU_T3476": {
+    "file": "cards/SU_T3476.png",
+    "image": "SU_Card_T3476",
+    "name_zh": "T-34/76中型坦克",
+    "name_en": "T-34/76 Medium Tank"
+  },
+  "SU_T70": {
+    "file": "cards/SU_T70.png",
+    "image": "SU_Card_T70",
+    "name_zh": "T-70 轻坦克",
+    "name_en": "T-70 Light Tank"
+  },
+  "SU_ZiS30": {
+    "file": "cards/SU_ZiS30.png",
+    "image": "SU_Card_ZiS30",
+    "name_zh": "ZIS-30轻型坦克歼击车",
+    "name_en": "ZiS-30 Anti-Tank Gun"
+  },
+  "SU_ZiS5B": {
+    "file": "cards/SU_ZiS5B.png",
+    "image": "SU_Card_ZiS5B",
+    "name_zh": "ZiS-5 B型修理卡车",
+    "name_en": "ZiS-5 B-type Repair Truck"
+  },
+  "UK_Churchill": {
+    "file": "cards/UK_Churchill.png",
+    "image": "UK_Card_Churchill",
+    "name_zh": "约瑟夫·艾金",
+    "name_en": "Joseph Ekin"
+  },
+  "UK_Commando": {
+    "file": "cards/UK_Commando.png",
+    "image": "UK_Card_Commando",
+    "name_zh": "突击队",
+    "name_en": "Commando"
+  },
+  "UK_FireFly": {
+    "file": "cards/UK_FireFly.png",
+    "image": "UK_Card_Firefly",
+    "name_zh": "雪曼萤火虫坦克",
+    "name_en": "Sherman Firefly"
+  },
+  "UK_Highlander": {
+    "file": "cards/UK_Highlander.png",
+    "image": "UK_Card_Jack",
+    "name_zh": "高地人杰克",
+    "name_en": "Highlander Jack"
+  },
+  "UK_Montgomery": {
+    "file": "cards/UK_Montgomery.png",
+    "image": "UK_Card_Montgomery",
+    "name_zh": "爱德华·蒙蒂",
+    "name_en": "Edward Monty"
+  },
+  "UK_Spy": {
+    "file": "cards/UK_Spy.png",
+    "image": "UK_Card_Spy",
+    "name_zh": "间谍特工",
+    "name_en": "Spy Operative"
+  },
+  "US_ATCamp": {
+    "file": "cards/US_ATCamp.png",
+    "image": "US_Card_ATCamp",
+    "name_zh": "M1反坦克炮阵地",
+    "name_en": "57mm M1 Anti-Tank Gun Camp"
+  },
+  "US_Airborne": {
+    "file": "cards/US_Airborne.png",
+    "image": "US_Card_Airborne",
+    "name_zh": "空降部队",
+    "name_en": "Airborne"
+  },
+  "US_AirborneGroup": {
+    "file": "cards/US_AirborneGroup.png",
+    "image": "US_Card_AirborneGroup",
+    "name_zh": "空降步枪部队",
+    "name_en": "Airlift Riflemen Group"
+  },
+  "US_AntiTankGun": {
+    "file": "cards/US_AntiTankGun.png",
+    "image": "US_Card_AntiTankGun",
+    "name_zh": "57mm反坦克炮操作班",
+    "name_en": "57mm Anti-Tank Gun"
+  },
+  "US_Chilson": {
+    "file": "cards/US_Chilson.png",
+    "image": "US_Card_Murphy",
+    "name_zh": "阿尔上将",
+    "name_en": "Lewarly Chilton"
+  },
+  "US_Doss": {
+    "file": "cards/US_Doss.png",
+    "image": "US_Card_Doss",
+    "name_zh": "戴斯蒙·多斯",
+    "name_en": "Desbond Dass"
+  },
+  "US_Engineer": {
+    "file": "cards/US_Engineer.png",
+    "image": "US_Card_Engineer",
+    "name_zh": "爆破工程兵",
+    "name_en": "Engineer"
+  },
+  "US_Ghost_M4": {
+    "file": "cards/US_Ghost_M4.png",
+    "image": "US_Card_Ghost_M4",
+    "name_zh": "伪装坦克模型",
+    "name_en": "Dummy Tank"
+  },
+  "US_Grenadier": {
+    "file": "cards/US_Grenadier.png",
+    "image": "US_Card_Grenadier",
+    "name_zh": "掷弹兵",
+    "name_en": "Grenadiers"
+  },
+  "US_GuardPost": {
+    "file": "cards/US_GuardPost.png",
+    "image": "US_Card_GuardPost",
+    "name_zh": "观测哨",
+    "name_en": "Observation Post"
+  },
+  "US_HowitzerCamp": {
+    "file": "cards/US_HowitzerCamp.png",
+    "image": "US_Card_MortarCamp",
+    "name_zh": "M3轻曲射炮阵地",
+    "name_en": "105mm M3 Howitzer Camp"
+  },
+  "US_Jeep": {
+    "file": "cards/US_Jeep.png",
+    "image": "US_Card_Jeep",
+    "name_zh": "Willis MB越野车",
+    "name_en": "Willis MB Jeep"
+  },
+  "US_JumboSherman": {
+    "file": "cards/US_JumboSherman.png",
+    "image": "US_Card_M4A3E2Jumbo",
+    "name_zh": "M4A3E2巨无霸",
+    "name_en": "M4A3E2 Jumbo Sherman"
+  },
+  "US_LVT1": {
+    "file": "cards/US_LVT1.png",
+    "image": "US_Card_LVT4",
+    "name_zh": "LVT-1登陆车",
+    "name_en": "LVT-1 Alligator"
+  },
+  "US_M10Wolverine": {
+    "file": "cards/US_M10Wolverine.png",
+    "image": "US_Card_M10Wolverine",
+    "name_zh": "M10坦克歼击车「狼獾」",
+    "name_en": "M10 Wolverine"
+  },
+  "US_M16MGMC": {
+    "file": "cards/US_M16MGMC.png",
+    "image": "US_Card_M16MGMC",
+    "name_zh": "M16防空车",
+    "name_en": "M16 Meat Chopper"
+  },
+  "US_M24Chaffee": {
+    "file": "cards/US_M24Chaffee.png",
+    "image": "US_Card_M24Chaffee",
+    "name_zh": "M24霞飞坦克",
+    "name_en": "M24 Chaffee"
+  },
+  "US_M26Pershing": {
+    "file": "cards/US_M26Pershing.png",
+    "image": "US_Card_M26Pershing",
+    "name_zh": "M26潘兴坦克",
+    "name_en": "M26 Pershing"
+  },
+  "US_M2Camp": {
+    "file": "cards/US_M2Camp.png",
+    "image": "US_Card_M2Camp",
+    "name_zh": "M2重机枪阵地",
+    "name_en": "M2 HMG Camp"
+  },
+  "US_M3Lee": {
+    "file": "cards/US_M3Lee.png",
+    "image": "US_Card_M3Lee",
+    "name_zh": "M3李坦克",
+    "name_en": "M3 Lee"
+  },
+  "US_M4Calliope": {
+    "file": "cards/US_M4Calliope.png",
+    "image": "US_Card_M4Calliope",
+    "name_zh": "雪曼火箭炮",
+    "name_en": "Sherman Calliope"
+  },
+  "US_M4Crocodile": {
+    "file": "cards/US_M4Crocodile.png",
+    "image": "US_Card_M4Crocodile",
+    "name_zh": "M4雪曼坦克「鳄鱼式」",
+    "name_en": "M4 Sherman Crocodile"
+  },
+  "US_M4Sherman": {
+    "file": "cards/US_M4Sherman.png",
+    "image": "US_Card_M4Sherman",
+    "name_zh": "M4雪曼坦克",
+    "name_en": "M4 Sherman"
+  },
+  "US_M7Priest": {
+    "file": "cards/US_M7Priest.png",
+    "image": "US_Card_M7Priest",
+    "name_zh": "M7牧师式自走砲",
+    "name_en": "M7 Priest"
+  },
+  "US_M8GreyHound": {
+    "file": "cards/US_M8GreyHound.png",
+    "image": "US_Card_M8GreyHound",
+    "name_zh": "M8灰狗装甲车",
+    "name_en": "M8 Greyhound"
+  },
+  "US_MachineGunGroup": {
+    "file": "cards/US_MachineGunGroup.png",
+    "image": "US_Card_MachineGunGroup",
+    "name_zh": "BAR支援火力班",
+    "name_en": "BAR Support Team"
+  },
+  "US_MattJeep": {
+    "file": "cards/US_MattJeep.png",
+    "image": "US_Card_MattJeep",
+    "name_zh": "麦克·埃文斯",
+    "name_en": "Mac Evans"
+  },
+  "US_Medic": {
+    "file": "cards/US_Medic.png",
+    "image": "US_Card_Medic",
+    "name_zh": "医务兵",
+    "name_en": "Medic"
+  },
+  "US_MortarTeam": {
+    "file": "cards/US_MortarTeam.png",
+    "image": "US_Card_MortarTeam",
+    "name_zh": "60mm迫击炮操作班",
+    "name_en": "60mm Mortar Team"
+  },
+  "US_Patton": {
+    "file": "cards/US_Patton.png",
+    "image": "US_Card_Patton",
+    "name_zh": "乔治·巴顿",
+    "name_en": "Gregory Button"
+  },
+  "US_Ranger": {
+    "file": "cards/US_Ranger.png",
+    "image": "US_Card_Ranger",
+    "name_zh": "游骑兵",
+    "name_en": "Rangers"
+  },
+  "US_RifleMan": {
+    "file": "cards/US_RifleMan.png",
+    "image": "US_Card_RifleMan",
+    "name_zh": "步枪手",
+    "name_en": "Riflemen"
+  },
+  "US_Sniper": {
+    "file": "cards/US_Sniper.png",
+    "image": "US_Card_Sniper",
+    "name_zh": "狙击手",
+    "name_en": "Sniper"
+  },
+  "US_SupplyDepot": {
+    "file": "cards/US_SupplyDepot.png",
+    "image": "US_Card_SupplyDepot",
+    "name_zh": "补给仓库",
+    "name_en": "Supply Depot"
+  },
+  "US_TrainingCamp": {
+    "file": "cards/US_TrainingCamp.png",
+    "image": "US_Card_TrainingCamp",
+    "name_zh": "训练营",
+    "name_en": "Training Camp"
+  },
+  "US_TrenchGun": {
+    "file": "cards/US_TrenchGun.png",
+    "image": "US_Card_TrenchGun",
+    "name_zh": "堑壕枪兵",
+    "name_en": "Trench Gunner"
+  },
+  "US_WarDogRecon": {
+    "file": "cards/US_WarDogRecon.png",
+    "image": "US_Card_WarDogRecon",
+    "name_zh": "军犬兵",
+    "name_en": "Dog Recon"
+  },
+  "US_Winters": {
+    "file": "cards/US_Winters.png",
+    "image": "US_Card_Winters",
+    "name_zh": "温特斯上尉",
+    "name_en": "Captain Winder"
+  }
+}

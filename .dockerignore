@@ -1,0 +1,7 @@
+**
+!Dockerfile
+!requirements.txt
+!app/
+!app/**
+!road-to-valor-lpi/
+!road-to-valor-lpi/**
